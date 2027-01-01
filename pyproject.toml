@@ -1,0 +1,31 @@
+[project]
+name = "forgecode"
+version = "0.1.0"
+description = "An autonomous software engineering agent for existing repositories"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["ai", "developer-tools", "code-generation", "software-engineering"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Software Development",
+]
+
+[project.scripts]
+forgecode = "forgecode.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
